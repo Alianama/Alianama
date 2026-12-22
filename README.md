@@ -22,7 +22,7 @@
 
 <h2 align="center">🕹️ The Almac apps</h2>
 
-<p align="center">A family of pixel-art apps for the Mac, built to be light: native code, system engines, no Electron.</p>
+<p align="center">A family of pixel-art apps for the Mac. It started on Electron; the newer ones are native Rust and Swift, built to be light.</p>
 
 <table>
   <tr>
